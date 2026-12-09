@@ -49,8 +49,8 @@ Competitive-Programming-Java/
 
 | Platform | Solved |
 |----------|--------|
-| Codeforces| 113 |
-| Leetcode| 90 |
+| Codeforces| 147 |
+| Leetcode| 124 |
 
 > This table will be updated as I solve more problems.
 
